@@ -1,0 +1,18 @@
+{
+  "name": "Volt",
+  "chroma": [
+    246,
+    201,
+    99
+  ],
+  "sprites": {
+    "idle": "idle.png",
+    "blink": "blink.png",
+    "thinking": "thinking.png",
+    "tools": "tools.png",
+    "working": "working.png",
+    "failed": "failed.png",
+    "compacting": "thinking.png",
+    "stopped": "idle.png"
+  }
+}
